@@ -1,0 +1,36 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# IntelliJ/Android Studio
+*.iml
+.idea/
+*.iws
+*.ipr
+
+# Keystore files
+*.jks
+
+# External native build folder generated in Android Studio 2.2 and later
+.cxx/
+
+# Log files
+*.log
+
+# Android Studio captures
+captures/
+
+# Google Services (if any)
+google-services.json
+
+# NDK
+obj/
+
+# Kotlin incremental compilation
+.kotlinc/
+
+# Misc
+.DS_Store
